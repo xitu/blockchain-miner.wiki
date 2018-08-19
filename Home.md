@@ -12,7 +12,7 @@
 ### 积分及积分兑换
 
 - [译者积分表](https://github.com/xitu/gold-miner/blob/master/integrals.md)
-- [积分兑换：礼物列表](https://github.com/xitu/gold-miner/wiki/%E7%A7%AF%E5%88%86%E5%85%91%E6%8D%A2)
+- [积分兑换：礼物列表](#礼品列表)
 
 ---
 
@@ -28,6 +28,8 @@
 - 没有想要的礼物？[联系管理员](https://github.com/leviding) 添加吧。
 
 ### 礼品列表
+
+> 掘金翻译计划 — 区块链分舵将推出区块链特有礼品，敬请期待~
 
 | 礼物 | 礼物 |
 | :-: | :-: |
