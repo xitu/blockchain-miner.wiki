@@ -12,7 +12,7 @@
 ### 积分及积分兑换
 
 - [译者积分表](https://github.com/xitu/gold-miner/blob/master/integrals.md)
-- [积分兑换：礼物列表](#礼品列表)
+- [积分兑换：礼物列表](#如何兑换礼物)
 
 ---
 
