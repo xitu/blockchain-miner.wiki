@@ -11,7 +11,7 @@
 
 ### 积分及积分兑换
 
-- [译者积分表](https://github.com/xitu/blockchain-miner/wiki/%E8%AF%91%E8%80%85%E7%A7%AF%E5%88%86%E8%A1%A8) 【注：区块链分舵积分可以用于总舵，但总舵积分不能用于分舵。】
+- [译者积分表](https://github.com/xitu/blockchain-miner/wiki/%E8%AF%91%E8%80%85%E7%A7%AF%E5%88%86%E8%A1%A8) **（注：区块链分舵积分可以用于总舵，但总舵积分不能用于分舵。）**
 - [积分兑换：礼物列表](#如何兑换礼物)
 
 ---
